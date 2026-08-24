@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sara 👋
 
-<!--
-**SaraYildirim/SaraYildirim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Computer Science graduate (Anvendt datateknologi)** from OsloMet, with an interest in software development and building practical solutions.
 
-Here are some ideas to get you started:
+### 💻 Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Languages:** Java, Python, JavaScript, TypeScript, C++, C#
+* **Frontend:** React, HTML, CSS
+* **Backend:** .NET, Spring Boot
+* **Database:** SQL
+* **Cloud & DevOps:** Azure, Bash, GitHub
+* **Tools:** IntelliJ, VS Code, Figma, Jira
+
+I recently completed my bachelor's degree and am currently **looking for opportunities as a software developer**.
+
+I'm interested in learning, solving problems, and working on projects where I can grow as a developer.
+
+📫 Feel free to connect with me!
